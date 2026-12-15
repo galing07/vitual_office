@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Ilustrasi kantor virtual 3D Ruang Kerja Virtual">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071e19"/>
+      <stop offset="52%" stop-color="#0f3d32"/>
+      <stop offset="100%" stop-color="#0a2420"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.74" cy="0.22" r="0.45">
+      <stop offset="0%" stop-color="#f5c451" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#071e19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#153c33"/>
+      <stop offset="100%" stop-color="#0b2620"/>
+    </linearGradient>
+    <linearGradient id="tableGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c69a58"/>
+      <stop offset="100%" stop-color="#7c5729"/>
+    </linearGradient>
+    <linearGradient id="rackGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17232c"/>
+      <stop offset="100%" stop-color="#091017"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c451" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#f5c451" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d2f3a"/>
+      <stop offset="100%" stop-color="#155e63"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="640" fill="url(#sky)"/>
+  <rect width="960" height="640" fill="url(#sunGlow)"/>
+
+  <!-- Panoramic city skyline outside glass -->
+  <g opacity="0.28" fill="#5eead4">
+    <rect x="64" y="138" width="44" height="190" rx="4"/>
+    <rect x="122" y="96" width="58" height="232" rx="4"/>
+    <rect x="196" y="156" width="48" height="172" rx="4"/>
+    <rect x="260" y="76" width="66" height="252" rx="4"/>
+    <rect x="640" y="102" width="62" height="226" rx="4"/>
+    <rect x="718" y="64" width="70" height="264" rx="4"/>
+    <rect x="804" y="128" width="52" height="200" rx="4"/>
+    <rect x="870" y="160" width="42" height="168" rx="4"/>
+  </g>
+  <g fill="#f5c451" opacity="0.45">
+    <rect x="136" y="114" width="8" height="8" rx="1"/><rect x="154" y="114" width="8" height="8" rx="1"/>
+    <rect x="276" y="96" width="9" height="9" rx="1"/><rect x="296" y="116" width="9" height="9" rx="1"/>
+    <rect x="734" y="88" width="10" height="10" rx="1"/><rect x="756" y="112" width="10" height="10" rx="1"/>
+    <rect x="658" y="124" width="8" height="8" rx="1"/><rect x="820" y="146" width="8" height="8" rx="1"/>
+  </g>
+
+  <!-- Isometric Executive Penthouse Platform -->
+  <polygon points="480,196 876,368 480,552 84,368" fill="url(#floorTop)" stroke="#f5c451" stroke-opacity="0.42" stroke-width="2"/>
+  <polygon points="84,368 480,552 480,574 84,390" fill="#061713"/>
+  <polygon points="876,368 480,552 480,574 876,390" fill="#09211b"/>
+
+  <!-- Subtle architectural floor grid -->
+  <g stroke="#34d399" stroke-opacity="0.14" stroke-width="1">
+    <line x1="282" y1="282" x2="678" y2="460"/>
+    <line x1="381" y1="239" x2="777" y2="414"/>
+    <line x1="183" y1="325" x2="579" y2="506"/>
+    <line x1="678" y1="282" x2="282" y2="460"/>
+    <line x1="579" y1="239" x2="183" y2="414"/>
+    <line x1="777" y1="325" x2="381" y2="506"/>
+  </g>
+
+  <!-- Glass Boardroom Back Wall & Holographic Display -->
+  <polygon points="480,196 760,318 760,210 480,88" fill="#103d35" fill-opacity="0.46" stroke="#5eead4" stroke-opacity="0.38" stroke-width="1.5"/>
+  <polygon points="540,148 708,221 708,284 540,211" fill="url(#screenGrad)" stroke="#f5c451" stroke-opacity="0.65" stroke-width="2"/>
+  <line x1="564" y1="184" x2="676" y2="233" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+  <line x1="564" y1="200" x2="646" y2="236" stroke="#f5c451" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="678" cy="256" r="10" fill="#34d399" fill-opacity="0.85"/>
+
+  <!-- Left 3x42U AI Server Rack Suite -->
+  <g>
+    <polygon points="154,284 214,258 264,280 204,306" fill="#22313f" stroke="#f5c451" stroke-opacity="0.55" stroke-width="1.5"/>
+    <polygon points="154,284 204,306 204,412 154,390" fill="url(#rackGrad)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <polygon points="204,306 264,280 264,386 204,412" fill="#0d1822" stroke="#f5c451" stroke-opacity="0.45" stroke-width="1.2"/>
+    <!-- Glowing server blades -->
+    <g stroke-width="3" stroke-linecap="round">
+      <line x1="214" y1="318" x2="252" y2="301" stroke="#34d399"/>
+      <line x1="214" y1="334" x2="252" y2="317" stroke="#38bdf8"/>
+      <line x1="214" y1="350" x2="252" y2="333" stroke="#34d399"/>
+      <line x1="214" y1="366" x2="252" y2="349" stroke="#f5c451"/>
+      <line x1="214" y1="382" x2="252" y2="365" stroke="#34d399"/>
+    </g>
+    <circle cx="170" cy="316" r="3" fill="#34d399"/><circle cx="170" cy="332" r="3" fill="#38bdf8"/>
+    <circle cx="170" cy="348" r="3" fill="#34d399"/><circle cx="170" cy="364" r="3" fill="#f5c451"/>
+  </g>
+
+  <!-- Central Executive Conference Table -->
+  <ellipse cx="486" cy="378" rx="146" ry="66" fill="#051310" opacity="0.55"/>
+  <ellipse cx="486" cy="364" rx="142" ry="62" fill="url(#tableGrad)" stroke="#fde68a" stroke-opacity="0.65" stroke-width="2"/>
+  <ellipse cx="486" cy="362" rx="108" ry="44" fill="#102e28" fill-opacity="0.48" stroke="#f5c451" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- Collaboration data arcs between stations -->
+  <path d="M 248,312 Q 352,226 486,348" fill="none" stroke="url(#goldLine)" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path d="M 486,348 Q 608,266 708,354" fill="none" stroke="url(#goldLine)" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <!-- Team Avatars around Conference Table -->
+  <g>
+    <!-- Director / Owner (Golden halo) -->
+    <circle cx="486" cy="284" r="24" fill="#f5c451" fill-opacity="0.22" stroke="#f5c451" stroke-width="2"/>
+    <circle cx="486" cy="280" r="14" fill="#f5c451"/>
+    <path d="M 464,314 C 464,298 508,298 508,314" fill="#166534" stroke="#fde68a" stroke-width="1.5"/>
+
+    <!-- Specialist 1 (Left) -->
+    <circle cx="352" cy="342" r="13" fill="#38bdf8"/>
+    <path d="M 332,374 C 332,358 372,358 372,374" fill="#1e3a8a" stroke="#bae6fd" stroke-width="1.3"/>
+
+    <!-- Specialist 2 (Right) -->
+    <circle cx="622" cy="342" r="13" fill="#34d399"/>
+    <path d="M 602,374 C 602,358 642,358 642,374" fill="#065f46" stroke="#a7f3d0" stroke-width="1.3"/>
+
+    <!-- Specialist 3 (Front-Left) -->
+    <circle cx="418" cy="416" r="13" fill="#fbbf24"/>
+    <path d="M 398,448 C 398,432 438,432 438,448" fill="#78350f" stroke="#fde68a" stroke-width="1.3"/>
+
+    <!-- Specialist 4 (Front-Right) -->
+    <circle cx="556" cy="416" r="13" fill="#f472b6"/>
+    <path d="M 536,448 C 536,432 576,432 576,448" fill="#831843" stroke="#fbcfe8" stroke-width="1.3"/>
+  </g>
+
+  <!-- Right Lounge Coffee Bar -->
+  <g>
+    <polygon points="706,360 764,334 804,352 746,378" fill="#2c5347" stroke="#f5c451" stroke-opacity="0.5" stroke-width="1.5"/>
+    <polygon points="706,360 746,378 746,412 706,394" fill="#14322a"/>
+    <polygon points="746,378 804,352 804,386 746,412" fill="#1a4036"/>
+    <rect x="742" y="340" width="16" height="16" rx="4" fill="#f5c451"/>
+  </g>
+
+  <!-- Floating Minimal Studio Badges -->
+  <g>
+    <rect x="44" y="44" width="234" height="44" rx="22" fill="#09211b" fill-opacity="0.86" stroke="#f5c451" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="70" cy="66" r="7" fill="#34d399"/>
+    <text x="90" y="72" fill="#ecfdf5" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">3D VIRTUAL PENTHOUSE</text>
+  </g>
+  <g>
+    <rect x="692" y="556" width="224" height="42" rx="21" fill="#09211b" fill-opacity="0.86" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="718" cy="577" r="7" fill="#38bdf8"/>
+    <text x="736" y="583" fill="#e0f2fe" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="0.3">WEB + TELEGRAM 2-WAY</text>
+  </g>
+</svg>

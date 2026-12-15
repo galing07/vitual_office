@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {fresh,change,snapshot} from '../dist/team.js';
+test('Balasan dan tugas turunan hanya dapat menunjuk pesan di grup yang sama',()=>{
+ const s=fresh(3),[a,b,c]=s.members.map(m=>m.id);
+ change(s,{type:'room',name:'Konten',members:[a,b]});
+ const room=s.rooms.at(-1).id;
+ change(s,{type:'task',room,assignee:a,title:'Tuliskan naskah'});
+ const task=s.tasks.at(-1).id;
+ change(s,{type:'message',room,task,body:'Sertakan sumber.'},a);
+ const id=s.seq;
+ change(s,{type:'message',room,replyTo:id,body:'Siap.'},b);
+ assert.equal(s.messages.at(-1).replyTo,id);
+ assert.equal(s.messages.at(-1).task,task);
+ change(s,{type:'task',room,sourceMessage:id,assignee:b,title:'Verifikasi sumber'});
+ assert.equal(s.tasks.at(-1).sourceMessage,id);
+ assert.throws(()=>change(s,{type:'message',room:'studio',body:'Bocor',replyTo:id},c));
+ assert.throws(()=>change(s,{type:'task',room:'studio',title:'Tugas',assignee:c,sourceMessage:id},c));
+ assert(!snapshot(s,c).messages.some(m=>m.id===id));
+});

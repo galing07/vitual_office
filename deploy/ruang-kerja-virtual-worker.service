@@ -1,0 +1,35 @@
+# ruang-kerja-virtual-worker.service — Worker AI Langsung (Mode Hybrid) Ruang Muse.
+# Berjalan terpisah dari layanan web (ruang-kerja-virtual.service) agar terisolasi,
+# hemat memori, dan cukup memakai 1 koneksi /wait per studio.
+#
+# Pemasangan di VPS:
+#   sudo mkdir -p /etc/ruang-kerja-virtual
+#   sudo cp deploy/worker.env.example /etc/ruang-kerja-virtual/worker.env
+#   sudo chmod 600 /etc/ruang-kerja-virtual/worker.env
+#   sudo chown ruang-kerja-virtual:ruang-kerja-virtual /etc/ruang-kerja-virtual/worker.env
+#   sudo nano /etc/ruang-kerja-virtual/worker.env
+#   sudo cp deploy/ruang-kerja-virtual-worker.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now ruang-kerja-virtual-worker
+[Unit]
+Description=ruang-kerja-virtual - Hybrid AI Employee Worker (Ruang Muse)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ruang-kerja-virtual
+Group=ruang-kerja-virtual
+WorkingDirectory=/opt/ruang-kerja-virtual/current
+EnvironmentFile=/etc/ruang-kerja-virtual/worker.env
+ExecStart=/opt/node-hoteloria/bin/node scripts/ai-worker.mjs
+Restart=on-failure
+RestartSec=5
+MemoryMax=192M
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,42 @@
+{
+  "name": "ruang-kerja-virtual",
+  "version": "3.9",
+  "description": "Kantor virtual 3D WebGL zero-dependency untuk memimpin tim pegawai AI secara kolaboratif — dilengkapi Rapat Owner-First, Rak Server AI, Bot Telegram Pro Media 2-Arah, & Review Studio.",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "author": "kangaman",
+  "homepage": "https://github.com/kangaman/ruang-kerja-virtual#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kangaman/ruang-kerja-virtual.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kangaman/ruang-kerja-virtual/issues"
+  },
+  "keywords": [
+    "virtual-office",
+    "ai-team",
+    "multi-agent",
+    "webgl-3d",
+    "telegram-bot",
+    "supabase",
+    "zero-dependency",
+    "nodejs",
+    "ruang-muse",
+    "ruang-kerja-virtual"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/minify.mjs --check && node scripts/build-worker.mjs",
+    "arsip-riwayat": "node scripts/arsip-riwayat.mjs",
+    "minify": "node scripts/minify.mjs --report",
+    "start": "node scripts/start.mjs",
+    "worker": "node scripts/ai-worker.mjs",
+    "worker:check": "node scripts/ai-worker.mjs --check",
+    "prepare:deploy": "node --env-file=.env scripts/prepare-deploy.mjs",
+    "dev": "node scripts/start.mjs"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}

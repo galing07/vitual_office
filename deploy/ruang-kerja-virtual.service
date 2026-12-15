@@ -1,0 +1,23 @@
+# ruang-kerja-virtual.service — unit systemd live ruang-kerja-virtual.
+# Salinan /etc/systemd/system/ruang-kerja-virtual.service di server
+# (4 Des 2026, enabled + active). Baris aktif tidak diubah.
+[Unit]
+Description=ruang-kerja-virtual - Ruang Muse (ruang kerja tim Muse AI)
+After=network.target
+
+[Service]
+Type=simple
+User=ruang-kerja-virtual
+Group=ruang-kerja-virtual
+WorkingDirectory=/opt/ruang-kerja-virtual/current
+ExecStart=/opt/node-hoteloria/bin/node scripts/start.mjs
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Restart=on-failure
+RestartSec=5
+MemoryMax=256M
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
